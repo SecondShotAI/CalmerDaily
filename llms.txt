@@ -1,0 +1,33 @@
+# Second Shot AI
+
+> Second Shot AI is a disabled-owned, one-person media and AI business owned and operated by John Esposito, a disabled entrepreneur in Lake County, Florida. It uses AI-assisted workflows with human direction to research, make and publish shows across five YouTube channels, and makes the animated series The Mortadella Mob. John also runs VerifyLite, a tool for AI agents, for Unfallowed Ground LLC, a family-owned company that runs the family farm.
+
+Contact: founder@second-shot.org
+
+## Company
+
+- [About Second Shot AI](https://secondshotai.github.io/CalmerDaily/about.html): owner, location, contact and what the business publishes
+- [Recommended tools](https://secondshotai.github.io/CalmerDaily/recommended.html): the AI tools behind the shows, with an affiliate disclosure
+
+## YouTube channels
+
+- [Calmer Daily](https://secondshotai.github.io/CalmerDaily/calmer-daily.html): calm nature videos, Earth from orbit and guided meditations (@CalmerDaily)
+- [BuildingIt](https://secondshotai.github.io/CalmerDaily/buildingit.html): home of The Mortadella Mob and Bologna 1284 (@StillBuildingIt)
+- [SecondShotAI](https://secondshotai.github.io/CalmerDaily/secondshotai-channel.html): scripted AI debates and conversations about AI topics (@SecondShotAI)
+- [Son of a Vet](https://secondshotai.github.io/CalmerDaily/son-of-a-vet.html): military history podcast and YouTube channel (@ASonOfAVet)
+- [SecondShotsov](https://secondshotai.github.io/CalmerDaily/secondshotsov.html): newest channel (@secondshotsov)
+
+## Projects
+
+- [VerifyLite](https://secondshotai.github.io/CalmerDaily/verifylite.html): pay-per-call website safety checks, web utilities and on-chain data for AI agents, paid in USDC through x402; run by John Esposito for Unfallowed Ground LLC
+- [The Mortadella Mob](https://secondshotai.github.io/CalmerDaily/mortadella-mob.html): dark animated series set in Bologna in 1284; the pilot is finished
+- [Bologna 1284](https://secondshotai.github.io/CalmerDaily/bologna-1284.html): the history show behind The Mortadella Mob
+
+## Unfallowed Ground LLC
+
+- [Unfallowed Ground](https://secondshotai.github.io/CalmerDaily/unfallowed-ground.html): family-owned company that runs the family farm and VerifyLite; owned by Erika Wilson, John Esposito (CFO) and John Eldredge (COO)
+
+## Policies
+
+- [Privacy Policy](https://secondshotai.github.io/CalmerDaily/privacy.html)
+- [Terms of Service](https://secondshotai.github.io/CalmerDaily/terms.html)
