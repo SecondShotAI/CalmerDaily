@@ -1,18 +1,19 @@
 /* Second Shot AI site styles. One file for every page. */
+/* Palette (Jan 2027): deep ink navy, warm paper, terracotta + gold (Bologna), teal for calm */
 :root{
-  --bg:#f6f4ee;--bg-alt:#eeebe2;--card:#fffdf8;--ink:#1f2a24;--soft:#56655c;--line:#dcd6c8;
-  --accent:#3f6e57;--accent-ink:#ffffff;--accent-soft:#e2ece5;
-  --calm:#4f7a64;--build:#a8682a;--ai:#3d6aa8;--vet:#7a5a2f;--sov:#62666c;--tool:#5d4a9e;
-  --radius:14px;--shadow:0 1px 2px rgba(20,30,25,.06),0 8px 24px rgba(20,30,25,.06);
+  --bg:#f7f3ea;--bg-alt:#ece5d8;--card:#fffdf7;--ink:#101828;--soft:#475467;--line:#d8cfc0;
+  --accent:#c2410c;--accent-2:#b7791f;--accent-ink:#ffffff;--accent-soft:#fbe9dd;
+  --calm:#0f766e;--build:#c2410c;--ai:#175cd3;--vet:#92400e;--sov:#6941c6;--tool:#0e7490;
+  --radius:14px;--shadow:0 1px 2px rgba(16,24,40,.08),0 10px 28px rgba(16,24,40,.10);
   --serif:Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#121815;--bg-alt:#18201c;--card:#1b2420;--ink:#e6ebe7;--soft:#a0b1a7;--line:#2d3933;
-    --accent:#8fc1a5;--accent-ink:#0f1512;--accent-soft:#22312a;
-    --calm:#8fc1a5;--build:#e0a462;--ai:#8fb3e8;--vet:#cfae7a;--sov:#b4b8be;--tool:#b3a4ea;
-    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    --bg:#0b1220;--bg-alt:#111a2e;--card:#16213a;--ink:#f2f4f7;--soft:#b8c2d4;--line:#2a3a5c;
+    --accent:#fb923c;--accent-2:#f2b33d;--accent-ink:#1a1005;--accent-soft:#3a2413;
+    --calm:#2dd4bf;--build:#fb923c;--ai:#84adff;--vet:#f2b33d;--sov:#bdb4fe;--tool:#67e8f9;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35);
   }
 }
 *{box-sizing:border-box}
@@ -36,7 +37,7 @@ p{margin:0 0 1em}
 @supports (backdrop-filter:blur(4px)){.site-header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.2) blur(10px)}}
 .site-header .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;position:relative}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
-.brand-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font:700 .85rem/1 var(--sans);letter-spacing:.02em}
+.brand-mark{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;overflow:hidden;flex:none}.brand-mark svg{width:100%;height:100%;display:block}
 .nav-toggle{position:absolute;opacity:0;pointer-events:none}
 .nav-button{display:none;cursor:pointer;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font:600 .9rem var(--sans);color:var(--ink);background:var(--card)}
 .nav-toggle:focus-visible + .nav-button{outline:2px solid var(--accent);outline-offset:2px}
@@ -60,7 +61,7 @@ p{margin:0 0 1em}
 .section-head p{color:var(--soft)}
 
 /* Hero */
-.hero{padding:80px 0 64px;background:radial-gradient(1000px 400px at 85% -10%,var(--accent-soft),transparent 70%)}
+.hero{padding:80px 0 64px;background:radial-gradient(1000px 420px at 85% -10%,var(--accent-soft),transparent 65%),radial-gradient(700px 320px at 5% 0%,color-mix(in srgb,var(--accent-2) 22%,transparent),transparent 70%)}
 .hero .lede{margin-bottom:28px}
 .page-hero{padding:56px 0 36px;border-bottom:1px solid var(--line);background:radial-gradient(900px 300px at 90% -20%,var(--accent-soft),transparent 70%)}
 .page-hero .lede{margin-bottom:20px}
