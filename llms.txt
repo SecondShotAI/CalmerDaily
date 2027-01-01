@@ -17,6 +17,11 @@ Contact: founder@second-shot.org
 - [Son of a Vet](https://secondshotai.github.io/CalmerDaily/son-of-a-vet.html): military history podcast and YouTube channel (@ASonOfAVet)
 - [SecondShotsov](https://secondshotai.github.io/CalmerDaily/secondshotsov.html): newest channel (@secondshotsov)
 
+## Podcasts
+
+- [Second Shot AI](https://www.spreaker.com/podcast/second-shot-ai--6938796): debates, discussions and deep dives powered by artificial intelligence, on Spreaker
+- [Son of a Vet](https://www.spreaker.com/podcast/son-of-a-vet--6411892): military history, told by the son of a veteran, on Spreaker
+
 ## Projects
 
 - [VerifyLite](https://secondshotai.github.io/CalmerDaily/verifylite.html): pay-per-call website safety checks, web utilities and on-chain data for AI agents, paid in USDC through x402; run by John Esposito for Unfallowed Ground LLC
