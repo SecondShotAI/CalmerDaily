@@ -3,7 +3,7 @@
 Style reference: John's "Second Shot — Reforged in Battle" banner (armored bears, stone towers, Celtic shield with sun/star/moon, raven, ember fire, snow).
 
 ## Logo
-Crest mark (`logo-mark.svg`, lockup `logo.svg`): bear head in front of a stone tower, sun upper-left, crescent moon upper-right, ember star above the tower, raven perched at the tower's right, antique-gold ring on deep brown. All six elements John named: bear, tower, sun, moon, star, raven. Use the mark alone for favicon/avatar; lockup with "Reforged in Battle" tagline for headers/print. Minimum size 24px; clear space = height of the star.
+Crest mark (`logo-mark.svg`, lockup `logo.svg`), revised Jan 2, 2027 per John — no ring: the stone tower is the center, everything else goes around it. Ember star above the tower, sun upper-left, crescent moon upper-right, bear head lower-left, raven lower-right, all on deep brown. All six elements John named: bear, tower, sun, moon, star, raven. Use the mark alone for favicon/avatar; lockup with "Reforged in Battle" tagline for headers/print. Minimum size 24px; clear space = height of the star.
 
 ## Colors (sampled from banner)
 | Name | Hex | Use |
@@ -11,7 +11,7 @@ Crest mark (`logo-mark.svg`, lockup `logo.svg`): bear head in front of a stone t
 | Deep Brown Ink | #2b1d12 | Text, logo ground, dark backgrounds |
 | Near-Black Brown | #190a03 | Deepest shadows, raven |
 | Bronze | #865f3c | Secondary accents, borders |
-| Antique Gold | #d9ab6c | Primary brand accent, rings, rules |
+| Antique Gold | #d9ab6c | Primary brand accent, rules |
 | Light Gold | #efca8d | Highlights, sun, hover states |
 | Parchment Tan | #cb9556 | Tower/banner tan, mid accents |
 | Parchment Light | #f3e3c2 | Cards/panels on light |
