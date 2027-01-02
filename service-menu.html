@@ -54,10 +54,9 @@
 
   <div id="form-wrap" hidden>
     <div class="section-head" style="margin-top:48px"><span class="eyebrow">Step 2</span><h2 id="form-title">Tell me about your business</h2><p>A few short questions — this emails straight to me, and I'll reply personally.</p></div>
-    <form id="service-form" class="panel service-form" action="https://formsubmit.co/founder@second-shot.org" method="POST">
+    <form id="service-form" class="panel service-form" action="https://static-forms.com/f/ZwpBpM0R" method="POST">
       <input type="hidden" name="_subject" id="form-subject" value="Service Menu inquiry — Second Shot AI">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="subject" id="form-subject-plain" value="Service Menu inquiry — Second Shot AI">
       <input type="hidden" name="_next" value="https://secondshotai.github.io/CalmerDaily/service-menu.html?sent=1">
       <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="Service" id="form-service" value="">
@@ -76,7 +75,8 @@
       <label>Anything else I should know?
         <textarea name="Anything else" rows="3" placeholder="Optional"></textarea>
       </label>
-      <button type="submit" class="btn">Send to John</button>
+      <button type="submit" class="btn" id="send-btn">Send to John</button>
+      <p class="form-note" id="form-error" hidden>That didn't go through — please email me directly at <a href="mailto:founder@second-shot.org">founder@second-shot.org</a> instead.</p>
       <p class="form-note">No spam, no list. This goes to founder@second-shot.org and I reply myself.</p>
     </form>
   </div>
@@ -254,6 +254,7 @@ function showForm() {
   document.getElementById("form-title").textContent = current.name + " — tell me about your business";
   document.getElementById("form-service").value = current.name + " (" + current.price + ")";
   document.getElementById("form-subject").value = "Service Menu: " + current.name + " — Second Shot AI";
+  document.getElementById("form-subject-plain").value = "Service Menu: " + current.name + " — Second Shot AI";
   questionsBox.innerHTML = "";
   current.questions.forEach(function (q) {
     var label = document.createElement("label");
@@ -280,6 +281,29 @@ function showForm() {
   formWrap.hidden = false;
   formWrap.scrollIntoView({behavior: "smooth", block: "start"});
 }
+
+document.getElementById("service-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var btn = document.getElementById("send-btn");
+  var err = document.getElementById("form-error");
+  btn.disabled = true;
+  btn.textContent = "Sending…";
+  err.hidden = true;
+  fetch(form.action, {method: "POST", body: new FormData(form), redirect: "manual"})
+    .then(function (res) {
+      if (res.type === "opaqueredirect" || res.ok) {
+        window.location.href = "service-menu.html?sent=1";
+      } else {
+        throw new Error("submit failed");
+      }
+    })
+    .catch(function () {
+      btn.disabled = false;
+      btn.textContent = "Send to John";
+      err.hidden = false;
+    });
+});
 
 selectService(0, false);
 
