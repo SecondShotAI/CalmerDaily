@@ -128,3 +128,22 @@ a.card:hover{transform:translateY(-2px);border-color:var(--accent)}
 /* Embedded YouTube players */
 .video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#000;margin-bottom:20px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* Service Menu page */
+.service-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin-bottom:28px}
+button.service-card{font:inherit;text-align:left;cursor:pointer;align-items:flex-start}
+button.service-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+button.service-card.selected{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:1px;background:var(--accent-soft)}
+.service-detail{margin-bottom:8px}
+.service-detail .eyebrow{margin-bottom:8px}
+.service-price{font:700 1.6rem/1.2 var(--serif);color:var(--accent);margin:0 0 12px}
+.service-form{display:grid;gap:16px}
+.service-form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+.service-form input[type="text"],.service-form input[type="email"],.service-form input[type="tel"],.service-form select,.service-form textarea{font:inherit;font-weight:400;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.service-form input:focus,.service-form select:focus,.service-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.form-row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media (max-width:640px){.form-row{grid-template-columns:1fr}}
+#service-questions{display:grid;gap:16px}
+.service-form .btn{justify-self:start;cursor:pointer}
+.form-note{margin:0;color:var(--soft);font-size:.9rem}
+.honey{position:absolute;left:-9999px;opacity:0;height:0;width:0}

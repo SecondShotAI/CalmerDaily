@@ -9,6 +9,10 @@ Contact: founder@second-shot.org
 - [About Second Shot AI](https://secondshotai.github.io/CalmerDaily/about.html): owner, location, contact and what the business publishes
 - [Recommended tools](https://secondshotai.github.io/CalmerDaily/recommended.html): the AI tools behind the shows, with an affiliate disclosure
 
+## Services
+
+- [Service Menu](https://secondshotai.github.io/CalmerDaily/service-menu.html): business services — short videos ($299/4), 1-hour AI setup ($99), monthly content ($499/mo), grant help ($149-$999), website + Google Business Profile ($247 or $55/mo), free 3-Step Online Checkup
+
 ## YouTube channels
 
 - [Calmer Daily](https://secondshotai.github.io/CalmerDaily/calmer-daily.html): calm nature videos, Earth from orbit and guided meditations (@CalmerDaily)
